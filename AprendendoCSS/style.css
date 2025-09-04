@@ -1,0 +1,25 @@
+* {
+margin: 0px;
+padding: 0px;
+
+}
+
+h1 {
+    color: rgb(233, 236, 39);
+    background-color: rgb(0, 0, 0);
+    font-size: 50px;
+    margin: 50px;
+    padding: 50px;
+    text-transform: uppercase;/* Transfora o texto em maiusculo */
+    font-weight: bold;/* exoessura */
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;/* estilo da fonte */
+    text-align: center; /* Alinha o texto  ao meio */
+    letter-spacing: 15px;
+    border-radius: 10px;/* Arredondar bordas */
+    border: solid black 5px;
+    box-shadow: yellow 10px 10px 20px;/* Faz a sombra */
+
+}
+p{
+    text-align: justify;/* Leva o texto ate o final da pagina */
+}
